@@ -668,12 +668,31 @@
         <section>
             <h2 class="section-title">Summary</h2>
             <p class="summary">
-                Backend Software Engineer specializing in scalable, high-performance server-side systems. Proven track record modernizing legacy architectures, building ERP/CRM integrations, and optimizing API performance in production commerce and healthcare platforms. Deep expertise in <strong>TypeScript/Node.js, Laravel, and PostgreSQL</strong>, with strong experience designing asynchronous systems, integration architectures, and business-critical backend workflows.
+                Backend Software Engineer specializing in scalable, high-performance server-side systems. Proven track record modernizing legacy architectures, building ERP/CRM integrations, and optimizing API performance in production commerce, healthcare, and AI platforms. Most recently took sole ownership of a production AI agent platform, leading it from an unreviewed, AI-generated codebase through a security and reliability audit, risk mitigation planning, and a phased refactor to launch. Deep expertise in <strong>TypeScript/Node.js, Python/FastAPI, Laravel, and PostgreSQL</strong>, with strong experience designing asynchronous systems, integration architectures, and business-critical backend workflows.
             </p>
         </section>
 
         <section>
             <h2 class="section-title">Experience</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Software Engineer</div>
+                        <div class="job-company">Nanovate · Cairo, Egypt</div>
+                    </div>
+                    <div class="job-meta">November 2026 — Present</div>
+                </div>
+                <ul class="job-items">
+                    <li>Owned Nanovate's AI agent platform end to end as the company's <strong>only software engineer</strong>: a <strong>FastAPI and React</strong> product for building AI chat and voice agents on WhatsApp, Telegram and Messenger, with payments and subscriptions on AWS.</li>
+                    <li>Audited the inherited AI-generated codebase, shipped without any code review, by testing every customer-facing feature and then the code itself; documented <strong>43 production risks</strong> across security, billing, reliability and infrastructure.</li>
+                    <li>Turned the audit into an <strong>RMMM</strong> (Risk Mitigation, Monitoring and Management) plan and a phased refactor roadmap ranked by customer and revenue impact, and carried it through to the platform's <strong>production launch</strong>.</li>
+                    <li>Closed account-takeover and data-exposure paths, including SSRF from agent tools to internal AWS endpoints, cross-tenant data access, brute-force logins, a cross-site password reset flaw, Messenger OAuth CSRF, and secrets and personal data in CloudWatch logs.</li>
+                    <li>Restored billing integrity: idempotent charges and refunds, subscriptions fulfilled on payment, invoices that match the shown price, metered voice usage, and credit controls that stopped free-credit farming and negative balances.</li>
+                    <li>Removed single points of failure: provider timeouts so one slow AI provider can no longer take the API down, request and prompt size limits, capped RDS connections, and graceful restarts so deploys stop dropping calls and messages.</li>
+                    <li>Built the release and operations baseline the platform lacked: CI gates that block broken builds, a staging environment, reproducible deploys with rollback, failure alerting, cross-region backups, and triage of <strong>419 dependency advisories</strong>, including the JWT library.</li>
+                </ul>
+            </div>
 
             <div class="job">
                 <div class="job-header">
@@ -728,7 +747,9 @@
                     <div class="skill-tags">
                         <span class="tag">Nest.js</span>
                         <span class="tag">Laravel</span>
+                        <span class="tag">FastAPI</span>
                         <span class="tag">Next.js</span>
+                        <span class="tag">React</span>
                         <span class="tag">Odoo</span>
                         <span class="tag">LiveKit</span>
                     </div>
@@ -793,7 +814,7 @@
         </section>
 
         <footer>
-            <p>Built with plain HTML & CSS · Last updated Sep 2026</p>
+            <p>Built with plain HTML & CSS · Last updated Dec 2026</p>
         </footer>
     </div>
 </body>
