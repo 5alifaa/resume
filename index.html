@@ -668,7 +668,7 @@
         <section>
             <h2 class="section-title">Summary</h2>
             <p class="summary">
-                Backend Software Engineer specializing in scalable, high-performance server-side systems. Proven track record modernizing legacy architectures, building ERP/CRM integrations, and optimizing API performance in production commerce, healthcare, and AI platforms. Most recently took sole ownership of a production AI agent platform, leading it from an unreviewed, AI-generated codebase through a security and reliability audit, risk mitigation planning, and a phased refactor to launch. Deep expertise in <strong>TypeScript/Node.js, Python/FastAPI, Laravel, and PostgreSQL</strong>, with strong experience designing asynchronous systems, integration architectures, and business-critical backend workflows.
+                Backend software engineer with 3+ years building production systems for commerce, healthcare, and AI products in <strong>TypeScript/Node.js, Python/FastAPI, Laravel, and PostgreSQL</strong>. Most recently the sole engineer on an AI agent platform, taking an unreviewed AI-generated codebase through a security and reliability audit and a phased refactor to launch. Focused on payments, integrations, and asynchronous systems.
             </p>
         </section>
 
@@ -681,16 +681,14 @@
                         <div class="job-title">Software Engineer</div>
                         <div class="job-company">Nanovate · Cairo, Egypt</div>
                     </div>
-                    <div class="job-meta">November 2026 — Present</div>
+                    <div class="job-meta">Nov 2026 — Present</div>
                 </div>
                 <ul class="job-items">
-                    <li>Owned Nanovate's AI agent platform end to end as the company's <strong>only software engineer</strong>: a <strong>FastAPI and React</strong> product for building AI chat and voice agents on WhatsApp, Telegram and Messenger, with payments and subscriptions on AWS.</li>
-                    <li>Audited the inherited AI-generated codebase, shipped without any code review, by testing every customer-facing feature and then the code itself; documented <strong>43 production risks</strong> across security, billing, reliability and infrastructure.</li>
-                    <li>Turned the audit into an <strong>RMMM</strong> (Risk Mitigation, Monitoring and Management) plan and a phased refactor roadmap ranked by customer and revenue impact, and carried it through to the platform's <strong>production launch</strong>.</li>
-                    <li>Closed account-takeover and data-exposure paths, including SSRF from agent tools to internal AWS endpoints, cross-tenant data access, brute-force logins, a cross-site password reset flaw, Messenger OAuth CSRF, and secrets and personal data in CloudWatch logs.</li>
-                    <li>Restored billing integrity: idempotent charges and refunds, subscriptions fulfilled on payment, invoices that match the shown price, metered voice usage, and credit controls that stopped free-credit farming and negative balances.</li>
-                    <li>Removed single points of failure: provider timeouts so one slow AI provider can no longer take the API down, request and prompt size limits, capped RDS connections, and graceful restarts so deploys stop dropping calls and messages.</li>
-                    <li>Built the release and operations baseline the platform lacked: CI gates that block broken builds, a staging environment, reproducible deploys with rollback, failure alerting, cross-region backups, and triage of <strong>419 dependency advisories</strong>, including the JWT library.</li>
+                    <li><strong>Sole software engineer</strong> for Nanovate's AI agent platform (<strong>FastAPI, React, AWS</strong>): AI chat and voice agents on WhatsApp, Telegram, and Messenger, with subscriptions and payments.</li>
+                    <li>Audited the unreviewed, AI-generated codebase end to end and documented <strong>43 production risks</strong>; turned them into a risk mitigation (RMMM) plan and a phased refactor that took the platform to <strong>launch</strong>.</li>
+                    <li>Closed account-takeover and data-leak paths: SSRF to internal AWS endpoints, cross-tenant data access, brute-force login, cross-site password reset, and OAuth CSRF.</li>
+                    <li>Fixed billing integrity with idempotent charges and refunds, reliable subscription fulfillment, metered voice usage, and credit controls that ended free-credit abuse.</li>
+                    <li>Made the platform operable: provider timeouts and size limits, CI gates, staging, rollback, alerting, and cross-region backups; triaged <strong>419 dependency advisories</strong>.</li>
                 </ul>
             </div>
 
@@ -700,14 +698,13 @@
                         <div class="job-title">Software Engineer</div>
                         <div class="job-company"><a href="https://cartona.com/" target="_blank">Cartona</a> · Cairo, Egypt</div>
                     </div>
-                    <div class="job-meta">January 2025 — June 2026</div>
+                    <div class="job-meta">Jan 2025 — Jun 2026</div>
                 </div>
                 <ul class="job-items">
-                    <li>Played a key role in migrating the retailer backend from Rails to <strong>Laravel and Go</strong>, helping cut API latency from 500ms &amp; 3s to ~<strong>90ms</strong> via OpenSearch and Go.</li>
-                    <li>Built an Odoo integration to sync orders, inventory, and deliveries in real time with merchants' ERP systems.</li>
-                    <li>Redesigned the order lifecycle by separating enterprise and marketplace flows, aligning purchasing, sales, and fulfillment as the business scaled.</li>
-                    <li>Diagnosed and resolved a race condition in the async payment pipeline, eliminating a source of duplicate charges and failed transactions in production.</li>
-                    <li>Designed the integration and transaction flow architecture for a new credit platform, covering partner integrations, authentication, session handling, and transaction lifecycle.</li>
+                    <li>Migrated core parts of the retailer backend from Rails to <strong>Laravel and Go</strong>, using OpenSearch to cut API latency from 500ms–3s to ~<strong>90ms</strong>.</li>
+                    <li>Built a real-time Odoo integration syncing orders, inventory, and deliveries with merchants' ERP systems.</li>
+                    <li>Found and fixed a race condition in the async payment pipeline that caused duplicate charges and failed transactions in production.</li>
+                    <li>Split the order lifecycle into enterprise and marketplace flows, and designed the transaction architecture for a new credit platform (partner integrations, auth, sessions).</li>
                 </ul>
             </div>
 
@@ -717,15 +714,13 @@
                         <div class="job-title">Backend Software Engineer (Freelance)</div>
                         <div class="job-company">Independent Contractor · Remote</div>
                     </div>
-                    <div class="job-meta">July 2023 — December 2024</div>
+                    <div class="job-meta">Jul 2023 — Dec 2024</div>
                 </div>
                 <ul class="job-items">
-                    <li><strong>Laboratory Information System (LIS):</strong> Developed an Odoo-based laboratory platform managing test ordering, sample tracking, and automated results reporting for clinical workflows; successfully deployed across two production medical laboratories (<a href="https://mozmenlabs.com/" target="_blank">Mozmen Labs ↗</a>, <a href="https://www.elfanarlabs.com/" target="_blank">El Fanar Labs ↗</a>).</li>
-                    <li><strong>Mentor.AI (B2B AI Assessment Platform):</strong> Architected a backend platform for automated sales training and candidate evaluation via simulated voice calls; integrated LiveKit/WebRTC for low-latency streaming calls alongside OpenAI and Deepgram APIs for real-time transcription and scoring.</li>
-                    <li><strong>DealBlaster.ai (Email Outreach System):</strong> Engineered the core backend services for an automated email outreach product, integrating GPT-driven content generation, Stripe billing, and the Gmail API to process 100+ daily email workflows reliably.</li>
-                    <li><strong>Wasel CRM (Custom Lead &amp; Campaign CRM):</strong> Designed a scalable CRM backend using Laravel and Filament, implementing queue-based workers for high-volume lead management and bulk campaign delivery with real-time per-recipient tracking and status error diagnostics.</li>
-                    <li><strong>AppAsap (Internal Code Generation Tooling):</strong> Built custom LLM-powered developer tooling using GPT models to automate backend project scaffolding, REST API route creation, and boilerplate code generation.</li>
-                    <li><strong>Distributed Idempotent Wallet Engine:</strong> Architected an event-driven digital wallet settling transactions asynchronously across decoupled services via RabbitMQ, enforcing strict idempotency and pessimistic row locking to prevent double-spending, supported by a tamper-evident SHA-256 audit ledger (PHP/Laravel, PostgreSQL, Docker).</li>
+                    <li><strong>LIS (Odoo):</strong> Built a laboratory information system for test orders, sample tracking, and automated result reports, running in production at two medical labs (<a href="https://mozmenlabs.com/" target="_blank">Mozmen Labs ↗</a>, <a href="https://www.elfanarlabs.com/" target="_blank">El Fanar Labs ↗</a>).</li>
+                    <li><strong>Mentor.AI:</strong> Architected the backend for an AI sales-training and candidate-assessment platform, streaming simulated voice calls over LiveKit/WebRTC with OpenAI and Deepgram for live transcription and scoring.</li>
+                    <li><strong>DealBlaster.ai:</strong> Built the core backend for a GPT-driven email outreach product with Stripe billing and the Gmail API, processing 100+ email workflows a day.</li>
+                    <li><strong>Idempotent Wallet Engine:</strong> Designed an event-driven wallet (Laravel, RabbitMQ, PostgreSQL) using idempotency keys and pessimistic row locks to prevent double-spending, with a tamper-evident SHA-256 audit ledger.</li>
                 </ul>
             </div>
         </section>
@@ -734,44 +729,57 @@
             <h2 class="section-title">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-row">
-                    <span class="skill-label">Programming Languages</span>
+                    <span class="skill-label">Languages</span>
                     <div class="skill-tags">
                         <span class="tag">PHP</span>
                         <span class="tag">TypeScript</span>
-                        <span class="tag">Node.js</span>
                         <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
                     </div>
                 </div>
                 <div class="skill-row">
-                    <span class="skill-label">Frameworks</span>
+                    <span class="skill-label">Backend</span>
                     <div class="skill-tags">
-                        <span class="tag">Nest.js</span>
                         <span class="tag">Laravel</span>
+                        <span class="tag">NestJS</span>
                         <span class="tag">FastAPI</span>
-                        <span class="tag">Next.js</span>
-                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
                         <span class="tag">Odoo</span>
-                        <span class="tag">LiveKit</span>
                     </div>
                 </div>
                 <div class="skill-row">
-                    <span class="skill-label">Databases</span>
+                    <span class="skill-label">Frontend</span>
+                    <div class="skill-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Next.js</span>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-label">Data &amp; Messaging</span>
                     <div class="skill-tags">
                         <span class="tag">PostgreSQL</span>
                         <span class="tag">MongoDB</span>
                         <span class="tag">Redis</span>
+                        <span class="tag">OpenSearch</span>
+                        <span class="tag">RabbitMQ</span>
                     </div>
                 </div>
                 <div class="skill-row">
-                    <span class="skill-label">Infrastructure & Tools</span>
+                    <span class="skill-label">Cloud &amp; DevOps</span>
                     <div class="skill-tags">
+                        <span class="tag">AWS (RDS, CloudWatch)</span>
                         <span class="tag">Docker</span>
-                        <span class="tag">AWS</span>
                         <span class="tag">GitHub Actions</span>
                         <span class="tag">Sentry</span>
                         <span class="tag">New Relic</span>
-                        <span class="tag">Distributed Systems &amp; Microservices</span>
-                        <span class="tag">RabbitMQ</span>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-label">AI &amp; Real-time</span>
+                    <div class="skill-tags">
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">Deepgram</span>
+                        <span class="tag">LiveKit/WebRTC</span>
                     </div>
                 </div>
             </div>
@@ -784,12 +792,12 @@
                     <div class="edu-name">Alexandria University</div>
                     <div class="edu-degree">B.Sc. in Computer Science</div>
                 </div>
-                <div class="edu-date">Sept 2019 — Jul 2023</div>
+                <div class="edu-date">Sep 2019 — Jul 2023</div>
             </div>
         </section>
 
         <section>
-            <h2 class="section-title">Achievements</h2>
+            <h2 class="section-title">Achievements &amp; Training</h2>
             <div class="achievement-item">
                 <div>
                     <a href="https://icpc.global/ICPCID/M851N8IAV7X1" target="_blank"><strong>ECPC Contestant</strong> ↗</a>
